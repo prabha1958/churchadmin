@@ -1,7 +1,7 @@
 
 export default function PrivacyPage() {
     return (
-        <div className="max-w-5xl mx-auto px-4 py-6 text-gray-800 dark:text-gray-200">
+        <div className="max-w-5xl mx-auto px-4 py-6 text-gray-800">
 
             <h1 className="font-bold text-2xl py-3 mt-6">
                 PRIVACY POLICY
